@@ -1,0 +1,54 @@
+name = input("Enter your Name: ")
+area = input("Enter your Area: ")
+
+phone = input("Enter your Phone Number: ")
+phone = phone.replace("-", "").replace(" ", "")
+
+while len(phone) != 11 or not phone.isdigit():
+    print("Phone number must be 11 digits.")
+    phone = input("Enter your Phone Number again: ")
+    phone = phone.replace("-", "").replace(" ", "")
+
+print("\nAvailable Services:")
+print("1. AC Service       - Rs. 1000 (Additional Hour: Rs. 800)")
+print("2. Carpenter        - Rs. 1200 (Additional Hour: Rs. 800)")
+print("3. Electrician      - Rs. 1500 (Additional Hour: Rs. 900)")
+
+choice = int(input("\nSelect your Service (1-3): "))
+
+if choice == 1:
+    service = "AC Service"
+    charges = 1000
+    extra = 800
+
+elif choice == 2:
+    service = "Carpenter"
+    charges = 1200
+    extra = 800
+
+elif choice == 3:
+    service = "Electrician"
+    charges = 1500
+    extra = 900
+
+else:
+    print("Invalid Service Selection!")
+    exit()
+
+hours = int(input("Enter Additional Hours: "))
+
+additional_charges = hours * extra
+total_bill = charges + additional_charges
+
+print("====================================")
+print("       SERVICE ORDER SYSTEM")
+print("====================================\n")
+
+
+print("Thank you for order", name)
+print("Our representative will arrive to:", area)
+print("Your contact number is:", phone)
+print( f"\nYour total bill payable is: Rs.{total_bill :,}\n")
+
+print("====================================")
+
