@@ -35,9 +35,14 @@ else:
     print("Invalid Service Selection!")
     exit()
 
-hours = int(input("Enter Additional Hours: "))
+total_hours = int(input("Enter Total Hours required: "))
 
-additional_charges = hours * extra
+if total_hours > 8:
+    additional_hours = total_hours - 8
+else:
+    additional_hours = 0
+
+additional_charges = additional_hours * extra
 total_bill = charges + additional_charges
 
 print("====================================")
