@@ -1,0 +1,22 @@
+class Vehicle():
+    def __init__(self ,color, brand):
+        self.color = color 
+        self.brand = brand
+        
+    def action (self):
+        print("drive")
+  
+
+class bike(Vehicle) :  
+  def action (self):
+      print("ride")
+      
+class car(Vehicle):
+   def action (self):
+       print("drive")   
+             
+car1 = car("Red" , "Honda")
+bike1 = bike(" Black", "Honda")      
+car1.action()
+bike1.action()
+
